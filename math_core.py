@@ -3,7 +3,7 @@ math_core.py
 
 def sum(a: int, b: int) -> int:
     """
-    Returns the addition of the two numbers.
+    Calculates the sum of two integers.
 
     Args:
         a: The first integer.
@@ -17,7 +17,7 @@ def sum(a: int, b: int) -> int:
 
 def multiply(a: int, b: int) -> int:
     """
-    Returns the product of the two numbers.
+    Calculates the product of two integers.
 
     Args:
         a: The first integer.
